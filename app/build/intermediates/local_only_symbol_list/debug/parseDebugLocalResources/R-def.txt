@@ -1,0 +1,7 @@
+R_DEF: Internal format may change without notice
+local
+color loopy_window_dark
+color loopy_window_light
+drawable ic_launcher
+string app_name
+style Theme.Loopy

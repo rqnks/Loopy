@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="loopy_window_dark">#0C0E13</color>
+    <color name="loopy_window_light">#F8F8FB</color>
+    <string name="app_name">Loopy</string>
+    <style name="Theme.Loopy" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/loopy_window_light</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowActionModeOverlay">true</item>
+    </style>
+</resources>
